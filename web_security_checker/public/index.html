@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Security Checker</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Web Security Checker</h1>
+    <p class="muted">Checks HTTPS, certificate, security headers and cookies. Scan only sites you own or have permission to test.</p>
+    <form id="form" class="card">
+      <label for="url">Website address</label>
+      <div class="row">
+        <input id="url" placeholder="example.com" required autocomplete="off" spellcheck="false">
+        <button id="submit">Scan</button>
+      </div>
+    </form>
+    <p id="status" role="status"></p>
+    <ul id="findings"></ul>
+    <p class="muted">A clean report does not mean the site is secure.</p>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
