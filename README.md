@@ -1,4 +1,4 @@
-# Portfolio
+# Course projects
 
 Group projects from university courses: Sisu study planner and a traffic condition checker (both Java).
 
