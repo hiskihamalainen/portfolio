@@ -1,1 +1,0 @@
-# Run "python bussikuski.py" in the folder
