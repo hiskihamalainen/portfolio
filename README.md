@@ -1,2 +1,2 @@
 # Portfolio
-## Bussikuski and Valentines are own projects, while Sisu and WeatherConditions are group projects from courses.
+## password_checker, web_security_checker, bussikuski, valentines are own projects, while sisu and weather_conditions are group projects from courses.
