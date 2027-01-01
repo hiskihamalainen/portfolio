@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://api.pwnedpasswords.com">
+  <title>Password Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Password Checker</h1>
+    <p>Based on NIST SP 800-63B-4. Your password stays in your browser; the breach check sends only 5 characters of its hash.</p>
+  </header>
+  <main>
+    <section class="card">
+      <label for="password">Password</label>
+      <div class="row">
+        <input id="password" type="password" autocomplete="off" spellcheck="false">
+        <button id="show" type="button" class="ghost" aria-pressed="false">Show</button>
+      </div>
+      <meter id="meter" min="0" max="4" low="3" high="4" optimum="4" value="0" aria-label="Checks passed"></meter>
+      <p class="status"><strong id="verdict"></strong><span id="count"></span></p>
+      <ul id="rules"></ul>
+      <div class="grid">
+        <div><label for="username">Username (optional)</label><input id="username" autocomplete="off"></div>
+        <div><label for="service">Service name (optional)</label><input id="service" autocomplete="off"></div>
+      </div>
+      <label class="inline"><input id="mfa" type="checkbox"> Used only with multi-factor authentication</label>
+      <div class="actions">
+        <button id="breach" type="button">Check data breaches</button>
+        <button id="generate" type="button" class="ghost">Generate</button>
+        <button id="copy" type="button" class="ghost">Copy</button>
+      </div>
+      <p id="result" role="status"></p>
+    </section>
+    <aside class="card">
+      <h2>NIST guidance</h2>
+      <h3>For you</h3>
+      <ul>
+        <li>Make it long. A passphrase of unrelated words works well.</li>
+        <li>Use a password manager and a unique password for every service.</li>
+        <li>Turn on multi-factor authentication.</li>
+        <li>Change a password if it may be compromised.</li>
+      </ul>
+      <p class="note">The second and third tips are general good practice.</p>
+      <h3>For services</h3>
+      <ul>
+        <li>Require 15 characters, or at least 8 with multi-factor authentication.</li>
+        <li>Allow at least 64 characters, spaces and Unicode.</li>
+        <li>No forced character mixes or periodic changes.</li>
+        <li>Block breached, common and context-specific passwords.</li>
+        <li>Allow paste and password managers.</li>
+        <li>No hints or security questions.</li>
+        <li>Rate-limit attempts and store salted hashes.</li>
+      </ul>
+      <a href="https://pages.nist.gov/800-63-4/sp800-63b/authenticators" rel="noreferrer" target="_blank">Read the standard</a>
+    </aside>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
