@@ -1,9 +1,0 @@
-*, *::before, *::after { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  font-family: Inter, system-ui, 'Segoe UI', sans-serif;
-  line-height: 1.5;
-  color: #4a1230;
-  -webkit-font-smoothing: antialiased;
-}
